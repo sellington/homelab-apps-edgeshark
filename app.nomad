@@ -62,7 +62,7 @@ job "edgeshark" {
       driver = "docker"
 
       config {
-        image = "ghcr.io/siemens/packetflix:latest"
+        image = "ghcr.io/siemens/packetflix@sha256:6bed7a0d2a95e1fa9a94ef3e8202a72920282f4926635ea6099e56061e9a8d13"
         ports = ["web"]
         args = [
           "--port=5001",
